@@ -1,0 +1,889 @@
+ /* styles.css */
+*{
+    padding: 0px;
+    margin: 0px;
+}
+ body {
+    font-family: Arial, sans-serif;
+    margin: auto;
+    padding: auto;
+    background-color: rgb(255, 255, 255);
+    background-size: cover;
+}
+    
+/*header bar*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #012712f1;
+    color: white;
+    animation: fadeInHeader 2s ease-in-out;
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+    animation: slideInLeft 2s ease-in-out;
+
+}
+
+header .logo {
+    height: 95px; /* Adjusted logo height */
+    margin-right: 20px; /* Space between logo and company name */
+}
+
+header .company-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+    animation: fadeInText 2.5s ease-in-out;
+}
+
+header .heritage {
+    font-size: 25px;
+    color: white;
+
+}
+
+header .finest-tea {
+    font-size: 20px;
+    color: rgb(158, 158, 16);
+}
+header nav ul {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    margin-left: 20px;
+    list-style-type: none;
+    gap: 60px;
+}
+ 
+header nav ul .nav-item {
+    animation: slideInRight 2s ease-in-out;
+}
+
+header nav ul li a {
+    color: rgb(202, 212, 50);
+    text-decoration: none;
+    font-size: 16px;
+}
+nav ul li a:hover {
+    color: #72b1f5; /* Change the color on hover */
+}
+
+/*home page body cover img*/
+.cover-image {
+    position: relative;
+    text-align: center;
+    padding: 50px 0;
+    animation: fadeInImage 2s ease-in-out;
+}
+
+.cover-image img {
+    width: 95%;
+    height: 600px;
+}
+
+.cover-text {
+    position: absolute;
+    top: 28%;
+    left: 8%; /* Adjust this value to position the text more to the left */
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(0, 0, 0);
+    font-family: 'Bree Serif', serif;
+    font-size: 50px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 10px;
+    animation: fadeInText 3.5s ease-in-out;
+}
+
+.cover-text .line1, .cover-text .line2 {
+    display: block;
+}
+@keyframes fadeInImage {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInHeader {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+ 
+
+/*Footer*/
+
+footer img {
+    width: 30px; /* Adjust the width as needed */
+    height: auto;
+    margin: 0 10px; /* Adjust the margin as needed */
+    transition: transform 0.3s ease;
+}
+
+footer img:hover {
+    transform: scale(1.2);
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+footer {
+    background-color: #0b2001e7;
+    color: rgb(12, 12, 12);
+    text-align: center;
+    padding: 20px; /* Increased padding for better spacing */
+    width: 100%;
+    position: relative;
+    bottom: auto;
+    left: none;
+    transform: translateX(0%);
+    animation: fadeInFooter 2.5s ease-in-out;
+}
+
+.footer-logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px; /* Space between logo and the rest of the footer */
+}
+
+.footer-logo {
+    height: 150px; /* Adjust as needed */
+    width: 150px;
+    margin-bottom: 5px;
+}
+
+.footer-logo:hover{
+    transform: none;
+}
+.company-name2 {
+     text-align: center;
+     font-family: 'Times New Roman', Times, serif;
+}
+
+
+.heritage {
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+    display: block;
+
+}
+
+.finest-tea {
+    font-size: 20px;
+    color: rgb(158, 158, 16);
+    font-weight: bold;
+    display: block;
+}
+
+footer p {
+    margin: 5px 0; /* Reduced line spacing */
+    font-family: Arial, sans-serif; /* Change to your preferred font */
+    font-weight: bold;
+    font-size: 18px;
+    color: #cdd2ebf1;
+}
+
+.social-media a {
+    margin: 0 10px; /* Space between social media icons */
+}
+
+@keyframes fadeInImage {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInFooter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/*home page video intro*/
+.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh; /* Adjust the height as needed */
+    text-align: center;
+    opacity: 0;
+    animation: fadeInVideo 2.5s forwards;
+    animation-delay: 1s;
+}
+
+.video video {
+    max-width: 100%;
+    height: auto;
+    
+}
+@keyframes fadeInVideo {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInImage {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/*product page type and grade selection*/
+
+
+
+.container {
+    display: flex;
+    justify-content: center; /* Center the container contents */
+    align-items: center; /* Center items vertically */
+    flex-direction: column-reverse; /* Align items in a column */
+    padding: 50px;
+    gap: 40px; /* Minimal space between items */
+}
+
+.product2 {
+    text-align: center;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    animation: fadeInUp 0.5s ease-in-out forwards;
+    opacity: 0;
+    max-width: 300px; /* Limit the maximum width of each product */
+    margin: 150px;
+}
+
+.product2 img {
+    width: 400px; /* Increase image size */
+    height:300px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.product2 button {
+    margin-top: 10px;
+    align-items: center;
+    padding: 15px 20px; /* Increase button size */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px; /* Increase font size */
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.product2 button:hover {
+    background-color: #0e8b14;
+}
+
+.product2:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*advertisment*/
+.carousel-inner{
+    animation: fadeInAd 2S forwards; 
+    animation-delay: 0s;
+
+}
+
+.carousel-item img {
+    max-width: 40%;
+    margin: 0 auto;
+    margin-top: 10px;
+    
+  }
+
+.advertisement-container {
+    display: flex;
+    justify-content: space-between;
+    width: 110%;
+}
+
+.advertisement {
+    position:relative;
+    max-width: 600px;
+    opacity: 0; 
+    animation: fadeInAd 3s forwards; 
+    animation-delay: 0s;
+}
+
+.advertisement img {
+    width: 70%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15%;
+    display: block;
+    margin-left: 6px;
+}
+
+.advertisement .overlay {
+    position: absolute;
+    top: 18.5%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-left: 6px;
+    height: auto;
+    width: 70%;
+    opacity: 0;
+    transition: 2s ease;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.advertisement:hover .overlay {
+    opacity: 1;
+}
+
+@keyframes fadeInAd {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*pop-up ad*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    text-align: center; /* Center text alignment for the entire body */
+}
+
+.popup-ad {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    z-index: 1000; /* On top of all content */
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.popup-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    cursor: pointer; /* Pointer cursor to indicate the image is clickable */
+    position: relative;
+}
+
+.order-now-btn {
+    display: none; /* Hidden by default */
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.popup-content img:hover + .order-now-btn,
+.order-now-btn:hover {
+    display: inline-block; /* Show button on hover */
+}
+/* Button hover effect */ 
+.order-now-btn:hover { 
+    background-color: #45a049; /* Change button color on hover */ 
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+
+/*cover img product page tea type*/
+.cover-image2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100vh; 
+}
+
+.cover-image2 img {
+    width: 70%;  
+    height: auto;  
+    border-radius: 10px;
+    display: block;
+    animation: fadeInZoom 2s ease-in-out;
+}
+
+@keyframes fadeInZoom {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+
+/*about us*/
+/* About Us Section */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.aboutus {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    animation: fadeInText 4s forwards;
+}
+
+.column1, .column2 {
+    flex: 1;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgba(121, 214, 84, 0.541);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    animation: fadeInText 2s forwards;
+    font-size: 20px; /* Increased font size */
+    text-align: justify;
+    
+}
+
+.column2 {
+    background-color: rgba(175, 236, 32, 0.541);
+    box-shadow: 0 0 10px rgba(78, 69, 69, 0.1);
+    font-size: 20px; /* Increased font size */
+    text-align: justify;
+}
+
+.product {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+/*Index page paragraphs*/
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.histry, .extradetails {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    animation: fadeInText 4s forwards;
+}
+
+.column22, .column21 {
+    flex: 1;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgba(121, 214, 84, 0.541);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    animation: fadeInText 2s forwards;
+    font-size: 18px; /* Increased font size */
+    text-align: justify;
+}
+
+.column21 {
+    background-color: rgba(175, 236, 32, 0.541);
+    box-shadow: 0 0 10px rgba(78, 69, 69, 0.1);
+}
+
+.product5 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product5 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/*contact us*/
+
+  
+  .contact-form { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; /* Center child elements horizontally */ 
+    background: white; 
+    padding: 10px; 
+    margin: 20px auto; 
+    width: 80%; 
+    max-width: 600px; 
+    border-radius: 5px; 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    animation: fadeInForm 2s forwards; /* Add animation */ 
+    animation-delay: 0s;
+ }
+
+
+    
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+  }
+.contact-form button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    animation: fadeInButton 2s forwards; /* Add animation */ 
+    animation-delay: 0s;
+    align-self: center;
+  }
+.contact-form button:hover {
+    background-color:#156904ec;
+  }
+
+
+
+
+@keyframes fadeInHero { 
+    from { 
+        opacity: 0;
+         transform: translateY(-20px);
+     } 
+     to { 
+        opacity: 1;
+         transform: translateY(0); 
+        } 
+ }
+ @keyframes fadeInForm { 
+    from { 
+        opacity: 0;
+        transform: translateY(20px); 
+    } 
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    } 
+} 
+@keyframes fadeInButton {
+     from {
+         opacity: 0; 
+         transform: translateY(20px); 
+        } 
+        to {
+             opacity: 1; 
+             transform: translateY(0); 
+            } 
+} 
+@keyframes fadeInInfo { 
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    } 
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    } 
+}
+
+
+
+
+/*Tea grades*/
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns per row */
+    gap: 20px; /* Space between grid items */
+    padding: 10px;
+    border: none; /* Frameless effect */
+}
+
+.tea-grade {
+    background-color: #f9f9f9; /* Light background for each tea grade */
+    padding: 20px; /* Increased padding for better spacing */
+    border-radius: 4px; /* Optional: Rounded corners */
+    opacity: 0; /* Start hidden */
+    transform: translateY(20px); /* Start slightly moved down */
+    animation: fadeIn 0.5s ease-in-out forwards; /* Animation effect */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 350px; /* Set a minimum height for uniform size */
+}
+
+.tea-product img {
+    width: 100%; /* Ensure images fit within their container */
+    height: auto; /* Keep original image height */
+}
+
+h4 {
+    font-size: 26px; /* Increased font size */
+    text-align: center; /* Center the heading */
+    margin: 10px 0; /* Add some margin for better spacing */
+}
+
+h3 {
+    margin: 10px 0; /* Add some margin for better spacing */
+}
+
+p4 {
+    font-size: 18px; /* Increased font size */
+    line-height: 1.8; /* Increased line spacing for better readability */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1; /* End state: fully visible */
+        transform: translateY(0); /* End state: original position */
+    }
+}
+
+
+/*by cart*/
+
+#main3 {
+    animation: fadeIn 2s forwards; /* Apply fade-in animation */
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem;
+}
+
+.products-list {
+    margin-top: 25px;
+    margin-left: 70px;
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: auto;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.product3 {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    animation: fadeIn 2s forwards; /* Apply fade-in animation */
+}
+
+.product3 img {
+    max-width: 90%;
+    height: auto;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.product3 h2 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.product3 p {
+    font-size: 1em;
+    color: #333;
+}
+
+.add-to-cart {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add-to-cart:hover {
+    background-color: #45a049;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+}
