@@ -1,0 +1,11 @@
+module.exports = [
+    { sku: "bopf-special-250", name: "BOPF Special Tea 250g", category: "Black tea", weight: "250g", price: 3, image: "products/bopf special tea 250g.jpg", description: "A brisk, full-bodied Ceylon black tea." },
+    { sku: "bopf-special-500", name: "BOPF Special Tea 500g", category: "Black tea", weight: "500g", price: 5, image: "products/bopf special tea 500g.jpg", description: "A brisk, full-bodied Ceylon black tea." },
+    { sku: "fbopf-extra-250", name: "FBOPF Extra Special Tea 250g", category: "Black tea", weight: "250g", price: 12, image: "products/fbopf extra specialtea 250.jpg", description: "An aromatic Ceylon tea with fine golden tips." },
+    { sku: "fbopf-extra-500", name: "FBOPF Extra Special Tea 500g", category: "Black tea", weight: "500g", price: 24, image: "products/fbopf extra specialtea500g.jpg", description: "An aromatic Ceylon tea with fine golden tips." },
+    { sku: "green-tea-250", name: "Green Tea 250g", category: "Green tea", weight: "250g", price: 5, image: "products/GREEN TO FOR A HEALTHY LIFE.jpg", description: "A light, fresh green tea with gentle grassy notes." },
+    { sku: "green-tea-500", name: "Green Tea 500g", category: "Green tea", weight: "500g", price: 10, image: "products/GREEN TO FOR A HEALTHY LIFE.jpg", description: "A light, fresh green tea with gentle grassy notes." },
+    { sku: "loose-leaf-bopf", name: "Loose Leaf BOPF Tea", category: "Loose leaf", weight: "Ceylon", price: 7, image: "products/loose leaf bof tea.jpg", description: "Loose-leaf BOPF with a rich, quick infusion." },
+    { sku: "premium-pekoe-250", name: "Premium Broken Pekoe Tea 250g", category: "Black tea", weight: "250g", price: 6, image: "products/premium broken pekoe tea 250g.jpg", description: "A classic broken pekoe with a robust, brisk cup." },
+    { sku: "premium-pekoe-500", name: "Premium Broken Pekoe Tea 500g", category: "Black tea", weight: "500g", price: 14, image: "products/premium broken pekoe tea 500g.jpg", description: "A classic broken pekoe with a robust, brisk cup." }
+];

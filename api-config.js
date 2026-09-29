@@ -1,0 +1,1 @@
+window.SINGHARAJA_API_URL = window.SINGHARAJA_API_URL || "";
